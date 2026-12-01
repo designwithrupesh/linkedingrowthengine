@@ -6532,15 +6532,10 @@
       "phase": "engagement",
       "started_at": "2026-12-01T11:17:32.665936+00:00",
       "deadline": "2026-12-01T16:17:32.665936+00:00",
-      "heartbeat_at": "2026-12-01T14:50:11.435215+00:00",
-      "cycles": 41,
-      "sessions": 40,
+      "heartbeat_at": "2026-12-01T14:55:11.692841+00:00",
+      "cycles": 42,
+      "sessions": 41,
       "recent_errors": [
-        {
-          "phase": "engagement",
-          "type": "HTTPError",
-          "at": "2026-12-01T14:20:11.613879+00:00"
-        },
         {
           "phase": "engagement",
           "type": "HTTPError",
@@ -6565,6 +6560,11 @@
           "phase": "engagement",
           "type": "HTTPError",
           "at": "2026-12-01T14:45:12.899076+00:00"
+        },
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-01T14:50:13.343505+00:00"
         }
       ]
     },
