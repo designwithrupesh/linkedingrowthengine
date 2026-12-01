@@ -6533,19 +6533,14 @@
       }
     },
     "supervisor": {
-      "status": "running",
-      "phase": "maintenance",
+      "status": "completed",
+      "phase": "handoff",
       "started_at": "2026-12-01T16:18:13.278770+00:00",
       "deadline": "2026-12-01T21:18:13.278770+00:00",
-      "heartbeat_at": "2026-12-01T21:03:18.149150+00:00",
-      "cycles": 21,
+      "heartbeat_at": "2026-12-01T21:18:13.482959+00:00",
+      "cycles": 22,
       "sessions": 3,
       "recent_errors": [
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-01T19:33:18.876416+00:00"
-        },
         {
           "phase": "maintenance",
           "type": "RuntimeError",
@@ -6570,6 +6565,11 @@
           "phase": "maintenance",
           "type": "RuntimeError",
           "at": "2026-12-01T20:48:19.852623+00:00"
+        },
+        {
+          "phase": "maintenance",
+          "type": "RuntimeError",
+          "at": "2026-12-01T21:03:20.233338+00:00"
         }
       ]
     },
