@@ -6529,12 +6529,12 @@
     },
     "supervisor": {
       "status": "running",
-      "phase": "engagement",
+      "phase": "maintenance",
       "started_at": "2026-12-01T16:18:13.278770+00:00",
       "deadline": "2026-12-01T21:18:13.278770+00:00",
-      "heartbeat_at": "2026-12-01T16:28:13.997284+00:00",
-      "cycles": 2,
-      "sessions": 2,
+      "heartbeat_at": "2026-12-01T16:33:14.183855+00:00",
+      "cycles": 3,
+      "sessions": 3,
       "recent_errors": [
         {
           "phase": "engagement",
@@ -6545,6 +6545,11 @@
           "phase": "engagement",
           "type": "HTTPError",
           "at": "2026-12-01T16:23:15.744803+00:00"
+        },
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-01T16:28:15.720775+00:00"
         }
       ]
     },
