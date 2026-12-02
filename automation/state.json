@@ -6533,12 +6533,12 @@
       }
     },
     "supervisor": {
-      "status": "running",
-      "phase": "engagement",
+      "status": "completed",
+      "phase": "handoff",
       "started_at": "2026-12-02T07:20:33.584241+00:00",
       "deadline": "2026-12-02T12:20:33.584241+00:00",
-      "heartbeat_at": "2026-12-02T12:20:02.330792+00:00",
-      "cycles": 27,
+      "heartbeat_at": "2026-12-02T12:20:33.785344+00:00",
+      "cycles": 28,
       "sessions": 10,
       "recent_errors": [
         {
