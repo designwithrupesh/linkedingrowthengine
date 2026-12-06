@@ -6553,11 +6553,11 @@
       }
     },
     "supervisor": {
-      "status": "running",
-      "phase": "engagement",
+      "status": "completed",
+      "phase": "handoff",
       "started_at": "2026-12-06T06:35:00.978765+00:00",
       "deadline": "2026-12-06T11:35:00.978765+00:00",
-      "heartbeat_at": "2026-12-06T11:35:00.475029+00:00",
+      "heartbeat_at": "2026-12-06T11:35:02.027950+00:00",
       "cycles": 21,
       "sessions": 1,
       "recent_errors": [
