@@ -6588,19 +6588,14 @@
       }
     },
     "supervisor": {
-      "status": "running",
-      "phase": "engagement",
+      "status": "completed",
+      "phase": "handoff",
       "started_at": "2026-12-13T09:03:30.438630+00:00",
       "deadline": "2026-12-13T14:03:30.438630+00:00",
-      "heartbeat_at": "2026-12-13T14:00:05.691698+00:00",
-      "cycles": 40,
-      "sessions": 30,
+      "heartbeat_at": "2026-12-13T14:03:30.612282+00:00",
+      "cycles": 41,
+      "sessions": 31,
       "recent_errors": [
-        {
-          "phase": "engagement",
-          "type": "HTTPError",
-          "at": "2026-12-13T13:30:06.041248+00:00"
-        },
         {
           "phase": "engagement",
           "type": "HTTPError",
@@ -6625,6 +6620,11 @@
           "phase": "engagement",
           "type": "HTTPError",
           "at": "2026-12-13T13:55:07.175666+00:00"
+        },
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-13T14:00:07.179384+00:00"
         }
       ]
     },
