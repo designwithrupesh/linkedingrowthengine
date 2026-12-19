@@ -6622,14 +6622,19 @@
       "phase": "engagement",
       "started_at": "2026-12-19T15:29:12.522085+00:00",
       "deadline": "2026-12-19T20:29:12.522085+00:00",
-      "heartbeat_at": "2026-12-19T15:34:13.495380+00:00",
-      "cycles": 1,
-      "sessions": 1,
+      "heartbeat_at": "2026-12-19T15:39:13.839749+00:00",
+      "cycles": 2,
+      "sessions": 2,
       "recent_errors": [
         {
           "phase": "engagement",
           "type": "HTTPError",
           "at": "2026-12-19T15:29:15.696277+00:00"
+        },
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-19T15:34:15.649462+00:00"
         }
       ]
     },
