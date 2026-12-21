@@ -6632,10 +6632,16 @@
       "phase": "engagement",
       "started_at": "2026-12-21T12:37:44.596306+00:00",
       "deadline": "2026-12-21T17:37:44.596306+00:00",
-      "heartbeat_at": "2026-12-21T12:37:44.924128+00:00",
-      "cycles": 0,
-      "sessions": 0,
-      "recent_errors": []
+      "heartbeat_at": "2026-12-21T12:42:45.162480+00:00",
+      "cycles": 1,
+      "sessions": 1,
+      "recent_errors": [
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-21T12:37:46.952309+00:00"
+        }
+      ]
     },
     "queue_preparation": {
       "status": "checked",
