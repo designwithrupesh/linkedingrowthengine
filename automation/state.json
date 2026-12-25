@@ -6648,45 +6648,14 @@
       }
     },
     "supervisor": {
-      "status": "completed",
-      "phase": "handoff",
-      "started_at": "2026-12-25T01:53:10.829248+00:00",
-      "deadline": "2026-12-25T06:53:10.829248+00:00",
-      "heartbeat_at": "2026-12-25T06:53:11.087961+00:00",
-      "cycles": 20,
+      "status": "running",
+      "phase": "maintenance",
+      "started_at": "2026-12-25T06:54:33.507524+00:00",
+      "deadline": "2026-12-25T11:54:33.507524+00:00",
+      "heartbeat_at": "2026-12-25T06:54:33.946250+00:00",
+      "cycles": 0,
       "sessions": 0,
-      "recent_errors": [
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-25T05:23:16.582053+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-25T05:38:16.879936+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-25T05:53:17.462214+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-25T06:08:17.545584+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-25T06:23:17.818076+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-25T06:38:17.878071+00:00"
-        }
-      ]
+      "recent_errors": []
     },
     "queue_preparation": {
       "status": "checked",
