@@ -6657,14 +6657,19 @@
       "phase": "engagement",
       "started_at": "2026-12-26T12:59:52.332242+00:00",
       "deadline": "2026-12-26T17:59:52.332242+00:00",
-      "heartbeat_at": "2026-12-26T13:04:53.136317+00:00",
-      "cycles": 1,
-      "sessions": 1,
+      "heartbeat_at": "2026-12-26T13:09:53.408524+00:00",
+      "cycles": 2,
+      "sessions": 2,
       "recent_errors": [
         {
           "phase": "engagement",
           "type": "HTTPError",
           "at": "2026-12-26T12:59:55.154087+00:00"
+        },
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-26T13:04:55.370227+00:00"
         }
       ]
     },
