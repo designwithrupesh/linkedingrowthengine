@@ -6657,10 +6657,16 @@
       "phase": "maintenance",
       "started_at": "2026-12-26T02:58:05.163890+00:00",
       "deadline": "2026-12-26T07:58:05.163890+00:00",
-      "heartbeat_at": "2026-12-26T02:58:05.494041+00:00",
-      "cycles": 0,
+      "heartbeat_at": "2026-12-26T03:13:05.660895+00:00",
+      "cycles": 1,
       "sessions": 0,
-      "recent_errors": []
+      "recent_errors": [
+        {
+          "phase": "maintenance",
+          "type": "RuntimeError",
+          "at": "2026-12-26T02:58:07.287249+00:00"
+        }
+      ]
     },
     "queue_preparation": {
       "status": "checked",
