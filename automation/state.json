@@ -6662,8 +6662,8 @@
       "phase": "maintenance",
       "started_at": "2026-12-26T23:01:33.793293+00:00",
       "deadline": "2026-12-27T04:01:33.793293+00:00",
-      "heartbeat_at": "2026-12-26T23:46:34.494388+00:00",
-      "cycles": 3,
+      "heartbeat_at": "2026-12-27T00:01:34.648186+00:00",
+      "cycles": 4,
       "sessions": 0,
       "recent_errors": [
         {
@@ -6680,6 +6680,11 @@
           "phase": "maintenance",
           "type": "RuntimeError",
           "at": "2026-12-26T23:31:35.831032+00:00"
+        },
+        {
+          "phase": "maintenance",
+          "type": "RuntimeError",
+          "at": "2026-12-26T23:46:35.945682+00:00"
         }
       ]
     },
