@@ -5043,6 +5043,11 @@
       "post": 0,
       "interaction": 0,
       "read": 0
+    },
+    "2026-12-31": {
+      "post": 0,
+      "interaction": 0,
+      "read": 0
     }
   },
   "reports": [
@@ -6673,45 +6678,14 @@
       }
     },
     "supervisor": {
-      "status": "completed",
-      "phase": "handoff",
-      "started_at": "2026-12-30T12:15:41.009853+00:00",
-      "deadline": "2026-12-30T17:15:41.009853+00:00",
-      "heartbeat_at": "2026-12-30T17:15:41.194517+00:00",
-      "cycles": 54,
-      "sessions": 51,
-      "recent_errors": [
-        {
-          "phase": "engagement",
-          "type": "HTTPError",
-          "at": "2026-12-30T16:15:52.643077+00:00"
-        },
-        {
-          "phase": "engagement",
-          "type": "HTTPError",
-          "at": "2026-12-30T16:20:52.855674+00:00"
-        },
-        {
-          "phase": "engagement",
-          "type": "HTTPError",
-          "at": "2026-12-30T16:25:53.092656+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-30T16:30:53.492474+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-30T16:45:53.484088+00:00"
-        },
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-30T17:00:54.054496+00:00"
-        }
-      ]
+      "status": "running",
+      "phase": "maintenance",
+      "started_at": "2026-12-30T20:34:11.906439+00:00",
+      "deadline": "2026-12-31T01:34:11.906439+00:00",
+      "heartbeat_at": "2026-12-30T20:34:12.216675+00:00",
+      "cycles": 0,
+      "sessions": 0,
+      "recent_errors": []
     },
     "queue_preparation": {
       "status": "checked",
