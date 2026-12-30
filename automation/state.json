@@ -6677,14 +6677,19 @@
       "phase": "maintenance",
       "started_at": "2026-12-30T07:14:54.088054+00:00",
       "deadline": "2026-12-30T12:14:54.088054+00:00",
-      "heartbeat_at": "2026-12-30T07:29:54.611981+00:00",
-      "cycles": 1,
+      "heartbeat_at": "2026-12-30T07:44:54.776303+00:00",
+      "cycles": 2,
       "sessions": 0,
       "recent_errors": [
         {
           "phase": "maintenance",
           "type": "RuntimeError",
           "at": "2026-12-30T07:14:56.533948+00:00"
+        },
+        {
+          "phase": "maintenance",
+          "type": "RuntimeError",
+          "at": "2026-12-30T07:29:56.727498+00:00"
         }
       ]
     },
