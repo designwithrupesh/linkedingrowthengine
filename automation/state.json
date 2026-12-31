@@ -6678,12 +6678,12 @@
       }
     },
     "supervisor": {
-      "status": "running",
-      "phase": "engagement",
+      "status": "completed",
+      "phase": "handoff",
       "started_at": "2026-12-31T06:35:44.464425+00:00",
       "deadline": "2026-12-31T11:35:44.464425+00:00",
-      "heartbeat_at": "2026-12-31T11:35:00.516002+00:00",
-      "cycles": 21,
+      "heartbeat_at": "2026-12-31T11:35:44.748428+00:00",
+      "cycles": 22,
       "sessions": 1,
       "recent_errors": [
         {
