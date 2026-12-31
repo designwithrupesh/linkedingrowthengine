@@ -6682,10 +6682,16 @@
       "phase": "engagement",
       "started_at": "2026-12-31T11:36:27.246992+00:00",
       "deadline": "2026-12-31T16:36:27.246992+00:00",
-      "heartbeat_at": "2026-12-31T11:36:27.737064+00:00",
-      "cycles": 0,
-      "sessions": 0,
-      "recent_errors": []
+      "heartbeat_at": "2026-12-31T11:41:27.889659+00:00",
+      "cycles": 1,
+      "sessions": 1,
+      "recent_errors": [
+        {
+          "phase": "engagement",
+          "type": "HTTPError",
+          "at": "2026-12-31T11:36:29.158392+00:00"
+        }
+      ]
     },
     "queue_preparation": {
       "status": "checked",
