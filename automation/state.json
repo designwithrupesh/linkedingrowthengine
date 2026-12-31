@@ -6687,15 +6687,10 @@
       "phase": "maintenance",
       "started_at": "2026-12-31T16:37:12.476852+00:00",
       "deadline": "2026-12-31T21:37:12.476852+00:00",
-      "heartbeat_at": "2026-12-31T20:52:16.042974+00:00",
-      "cycles": 17,
+      "heartbeat_at": "2026-12-31T21:07:16.224721+00:00",
+      "cycles": 18,
       "sessions": 0,
       "recent_errors": [
-        {
-          "phase": "maintenance",
-          "type": "RuntimeError",
-          "at": "2026-12-31T19:22:16.781278+00:00"
-        },
         {
           "phase": "maintenance",
           "type": "RuntimeError",
@@ -6720,6 +6715,11 @@
           "phase": "maintenance",
           "type": "RuntimeError",
           "at": "2026-12-31T20:37:17.721988+00:00"
+        },
+        {
+          "phase": "maintenance",
+          "type": "RuntimeError",
+          "at": "2026-12-31T20:52:17.791100+00:00"
         }
       ]
     },
